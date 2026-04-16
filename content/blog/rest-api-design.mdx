@@ -1,0 +1,39 @@
+---
+title: "REST API Design Best Practices"
+description: Guidelines for designing clean and maintainable REST APIs that developers love.
+date: "2025-01-12"
+image: https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1470&q=80
+minRead: 5
+author:
+  name: Leo
+  avatar: /my-avatar.png
+tags: [API, REST, Backend, Web Development]
+---
+
+Designing a good REST API requires following certain principles and conventions.
+
+## Key Principles
+
+- Use proper HTTP methods (GET, POST, PUT, DELETE)
+- Follow RESTful naming conventions
+- Return appropriate status codes
+- Version your API
+
+## Example Endpoint Structure
+
+```
+GET    /api/users          # List all users
+GET    /api/users/:id      # Get specific user
+POST   /api/users          # Create new user
+PUT    /api/users/:id      # Update user
+DELETE /api/users/:id      # Delete user
+```
+
+## Best Practices
+
+- Use nouns, not verbs in URLs
+- Keep URLs simple and intuitive
+- Provide clear error messages
+- Document your API thoroughly
+
+Follow these practices to build APIs that are easy to use and maintain.

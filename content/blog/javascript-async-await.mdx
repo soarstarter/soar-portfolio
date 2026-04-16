@@ -1,0 +1,40 @@
+---
+title: "Understanding Async/Await in JavaScript"
+description: A practical guide to asynchronous programming with async/await in modern JavaScript.
+date: "2025-01-09"
+image: https://images.unsplash.com/photo-1627398242454-45a1465c2479?auto=format&fit=crop&w=1470&q=80
+minRead: 4
+author:
+  name: Leo
+  avatar: /my-avatar.png
+tags: [JavaScript, Async, Programming, Tutorial]
+---
+
+Async/await makes asynchronous code easier to read and write in JavaScript.
+
+## What is Async/Await?
+
+Async/await is syntactic sugar built on top of Promises, making asynchronous code look synchronous.
+
+## Basic Example
+
+```javascript
+async function fetchData() {
+  try {
+    const response = await fetch('/api/data');
+    const data = await response.json();
+    return data;
+  } catch (error) {
+    console.error('Error:', error);
+  }
+}
+```
+
+## Benefits
+
+- Cleaner code than callbacks
+- Better error handling
+- Easier to read and maintain
+- Works with try/catch
+
+Async/await simplifies working with asynchronous operations in JavaScript.
